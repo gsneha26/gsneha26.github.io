@@ -6,7 +6,7 @@ subtitle: Assistant Professor of Electrical and Computer Engineering, <a href='h
 
 profile:
   align: right
-  image: prof_pic_placeholder.png # replace with your photo
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>goenka [at] princeton (dot) edu</p>
