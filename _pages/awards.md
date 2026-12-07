@@ -6,8 +6,8 @@ nav: true
 nav_order: 4
 ---
 
+- Biswas Family Foundation Fast Grant, 2026
 - [MIT Technology Review Innovator of the Year](https://www.technologyreview.com/2025/09/08/1121509/innovator-of-the-year-sneha-goenka/), 2025
-- MIT Technology Review Innovators Under 35, 2025
 - Stanford Centennial Teaching Assistant Award, 2024
 - Cardinal Ventures' Technical Founders Fellowship, 2024
 - [Forbes 30 Under 30](https://www.forbes.com/profile/sneha-goenka/), Science, 2023
