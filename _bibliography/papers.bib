@@ -1,115 +1,129 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
-}
-
-@book{einstein1956investigations,
+@inproceedings{goenka2026filtr,
+  title = {Filtr: Compiling Bioinformatics Recurrences},
+  author = {Vinaithirthan, Bala and Sundram, Shiv and Goenka, Sneha D and Kjolstad, Fredrik},
+  booktitle = {Proceedings of the ACM on Programming Languages (OOPSLA)},
+  year = {2026},
+  abbr = {OOPSLA},
+  doi = {10.1145/3839504},
+  selected = {true},
+  abstract = {Many bioinformatics algorithms, such as sequence alignment and structure prediction, can be expressed as recurrence equations over a dynamic programming matrix. Efficient implementations of these algorithms for large-scale biological data often require changing the order in which matrix cells are calculated and pruning ineffectual regions of the matrix from consideration altogether, but these techniques typically complicate implementation. We introduce Filtr, a domain-specific language (DSL) and compiler framework for bioinformatics recurrences. Filtr keeps the core recurrence rules separate from the pruning and scheduling strategies, where pruning acts as an approximation to limit where in the DP matrix cells are computed, and scheduling determines the iteration order for how cells are explored. Filtr compiles these high-level descriptions into optimized C++ code that matches the performance of hand-tuned implementations while enabling rapid exploration of new heuristics. Filtr is competitive with hand-optimized sequence-alignment libraries, ranging from 0.95x to 30x faster across biological benchmarks.},
   bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
+@article{neu2026ptpn11,
+  title = {Long-read genome sequencing determines phasing and methylation status of two de novo variants in PTPN11 in newborn with hypertrophic cardiomyopathy},
+  author = {Neu, Matthew and Gorzynski, John and Jain, Miten and Goenka, Sneha D and Moscarello, Tia and Bonner, Devon and Walrod, Juliana and Keehan, Laura and Montgomery, Stephen and Wheeler, Matthew and Ashley, Euan and Niehaus, Annie and Bernstein, Jonathan},
+  journal = {Genetics in Medicine Open},
+  year = {2026},
+  abbr = {GIM Open},
+  doi = {10.1016/j.gimo.2026.103879},
+  pdf = {https://www.gimopen.org/action/showPdf?pii=S2949-7744%2826%2900389-4},
   bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
-}
-
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
-}
-
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
+@misc{vinaithirthan2025codeless,
+  title = {Code Less, Align More: A Language for Accessible and Efficient Sequence Analysis Pipelines},
+  author = {Vinaithirthan, Bala and Sundram, Shiv and Goenka, Sneha D and Kjolstad, Fredrik},
+  howpublished = {Stanford CS191W project report},
+  year = {2025},
+  pdf = {https://cs191w.stanford.edu/projects/Vinaithirthan,%20Bala_Systems%20191W.pdf},
   bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
 }
 
-@book{przibram1967letters,
+@article{kolesnikov2024haplotagging,
+  title = {Local read haplotagging enables accurate long-read small variant calling},
+  author = {Kolesnikov, Alexey and Cook, Daniel and Nattestad, Maria and Brambrink, Lucas and McNulty, Brandy and Gorzynski, John and Goenka, Sneha D and Ashley, Euan A and Jain, Miten and Miga, Karen H and Paten, Benedict and Chang, Pi-Chuan and Carroll, Andrew and Shafin, Kishwar},
+  journal = {Nature Communications},
+  year = {2024},
+  abbr = {Nat. Commun.},
+  doi = {10.1038/s41467-024-50079-5},
+  pdf = {https://www.nature.com/articles/s41467-024-50079-5.pdf},
+  code = {https://github.com/google/deepvariant/releases/tag/v1.4.0},
   bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+}
+
+@phdthesis{goenka2024thesis,
+  title = {Specialized Hardware-Software Systems for High-Performance Evolutionary and Clinical Genomics},
+  author = {Goenka, Sneha D},
+  school = {Stanford University},
+  year = {2024},
+  abbr = {PhD Thesis},
+  html = {https://purl.stanford.edu/px421qh7904},
+  bibtex_show = {true},
+}
+
+@article{gorzynski2023landscape,
+  title = {The Landscape of Clinical Whole Genome Sequencing and the Emergence of Rapid Genetic Diagnosis in Critical Care},
+  author = {Gorzynski, John E and Goenka, Sneha D and Ashley, Euan A and Jain, Miten},
+  journal = {Advances in Molecular Pathology},
+  year = {2023},
+  abbr = {Adv. Mol. Pathol.},
+  doi = {10.1016/j.yamp.2023.08.002},
+  bibtex_show = {true},
+}
+
+@article{goenka2022accelerated,
+  title = {Accelerated identification of disease-causing variants with ultra-rapid nanopore genome sequencing},
+  author = {Goenka, Sneha D and Gorzynski, John E and Shafin, Kishwar and Fisk, Dianna G and Pesout, Trevor and Jensen, Tanner D and Monlong, Jean and Chang, Pi-Chuan and Baid, Gunjan and Bernstein, Jonathan A and Christle, Jeffrey W and Dalton, Karen P and Garalde, Daniel R and Grove, Megan E and Guillory, Joseph and Kolesnikov, Alexey and Nattestad, Maria and Ruzhnikov, Maura RZ and Samadi, Mehrzad and Sethia, Ankit and Spiteri, Elizabeth and Wright, Christopher J and Xiong, Katherine and Zhu, Tong and Jain, Miten and Sedlazeck, Fritz J and Carroll, Andrew and Paten, Benedict and Ashley, Euan A},
+  journal = {Nature Biotechnology},
+  year = {2022},
+  abbr = {Nat. Biotechnol.},
+  doi = {10.1038/s41587-022-01221-5},
+  code = {https://github.com/gsneha26/urWGS},
+  selected = {true},
+  bibtex_show = {true},
+}
+
+@article{gorzynski2022nejm,
+  title = {Ultrarapid nanopore genome sequencing in a critical care setting},
+  author = {Gorzynski, John E and Goenka, Sneha D and Shafin, Kishwar and Jensen, Tanner D and Fisk, Dianna G and Grove, Megan E and Spiteri, Elizabeth and Pesout, Trevor and Monlong, Jean and Baid, Gunjan and Bernstein, Jonathan A and Ceresnak, Scott and Chang, Pi-Chuan and Christle, Jeffrey W and Chubb, Henry and Dalton, Karen P and Dunn, Kyla and Garalde, Daniel R and Guillory, Joseph and Knowles, Joshua W and Kolesnikov, Alexey and Ma, Michael and Moscarello, Tia and Nattestad, Maria and Perez, Marco and Ruzhnikov, Maura RZ and Samadi, Mehrzad and Setia, Ankit and Wright, Chris and Wusthoff, Courtney J and Xiong, Katherine and Zhu, Tong and Jain, Miten and Sedlazeck, Fritz J and Carroll, Andrew and Paten, Benedict and Ashley, Euan A},
+  journal = {New England Journal of Medicine},
+  year = {2022},
+  abbr = {NEJM},
+  doi = {10.1056/NEJMc2112090},
+  pdf = {https://www.nejm.org/doi/pdf/10.1056/NEJMc2112090},
+  selected = {true},
+  bibtex_show = {true},
+}
+
+@article{gorzynski2022circgen,
+  title = {Ultra-rapid nanopore whole genome genetic diagnosis of dilated cardiomyopathy in an adolescent with cardiogenic shock},
+  author = {Gorzynski, John E and Goenka, Sneha D and Shafin, Kishwar and Jensen, Tanner D and Fisk, Dianna G and Grove, Megan E and Spiteri, Elizabeth and Pesout, Trevor and Monlong, Jean and Bernstein, Jonathan A and Ceresnak, Scott and Chang, Pi-Chuan and Christle, Jeffrey W and Chubb, Henry and Dunn, Kyla and Garalde, Daniel R and Guillory, Joseph and Ruzhnikov, Maura RZ and Wright, Chris and Wusthoff, Courtney J and Xiong, Katherine and Hollander, Seth A and Berry, Gerald J and Jain, Miten and Sedlazeck, Fritz J and Carroll, Andrew and Paten, Benedict and Ashley, Euan A},
+  journal = {Circulation: Genomic and Precision Medicine},
+  year = {2022},
+  abbr = {Circ. Genom. Precis. Med.},
+  doi = {10.1161/CIRCGEN.121.003591},
+  html = {https://www.ahajournals.org/doi/full/10.1161/CIRCGEN.121.003591},
+  bibtex_show = {true},
+}
+
+@inproceedings{goenka2020segalign,
+  title = {SegAlign: A Scalable GPU-Based Whole Genome Aligner},
+  author = {Goenka, Sneha D and Turakhia, Yatish and Paten, Benedict and Horowitz, Mark},
+  booktitle = {International Conference for High Performance Computing, Networking, Storage and Analysis (SC)},
+  year = {2020},
+  abbr = {SC},
+  doi = {10.1109/SC41405.2020.00043},
+  pdf = {https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9355243},
+  code = {https://github.com/gsneha26/SegAlign},
+  selected = {true},
+  abstract = {Pairwise Whole Genome Alignment (WGA) is a crucial first step to understanding evolution at the DNA sequence-level. Pairwise WGA of thousands of currently available species genomes could help make biological discoveries, however, computing them for even a fraction of the millions of possible pairs is prohibitive. SegAlign is a scalable, GPU-accelerated system for computing pairwise WGA, based on the standard seed-filter-extend heuristic, in which the filtering stage dominates the runtime and is accelerated using GPU(s). Using three vertebrate genome pairs, we show that SegAlign provides a speedup of up to 14x on an 8-GPU, 64-core AWS instance (p3.16xlarge) for WGA and nearly 2.3x reduction in dollar cost. SegAlign also allows parallelization over multiple GPU nodes and scales efficiently.},
+  bibtex_show = {true},
+}
+
+@inproceedings{turakhia2019darwinwga,
+  title = {Darwin-WGA: A Co-processor Provides Increased Sensitivity in Whole Genome Alignments with High Speedup},
+  author = {Turakhia, Yatish and Goenka, Sneha D and Bejerano, Gill and Dally, William J},
+  booktitle = {IEEE International Symposium on High Performance Computer Architecture (HPCA)},
+  year = {2019},
+  abbr = {HPCA},
+  doi = {10.1109/HPCA.2019.00050},
+  pdf = {https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8675186},
+  code = {https://github.com/gsneha26/Darwin-WGA},
+  selected = {true},
+  abstract = {Whole genome alignment (WGA) is an indispensable tool in comparative genomics to study how different life forms have been shaped by evolution at the molecular level. Existing software whole genome aligners are based on the seed-filter-and-extend paradigm with an ungapped filtering stage, which is responsible for their low sensitivity. We show that replacing ungapped filtering with gapped filtering increases the number of matching base pairs in alignments by up to 3x. Our accelerator, Darwin-WGA, is the first hardware accelerator for whole genome alignment and accelerates the gapped filtering stage. Implemented on an FPGA, Darwin-WGA provides up to 24x improvement (performance/$) in WGA over iso-sensitive software. An ASIC implementation on TSMC 40nm technology achieves up to 10x performance/watt improvement over state-of-the-art software at higher sensitivity, and up to 1,500x performance/watt improvement compared to iso-sensitive software.},
+  bibtex_show = {true},
 }
