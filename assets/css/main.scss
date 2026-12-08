@@ -34,3 +34,24 @@
 @use "tabs";
 @use "teachings";
 @use "typograms";
+
+// Site-specific additions
+.post-header .post-title {
+  color: var(--global-theme-color);
+}
+
+.highlight-blue {
+  color: var(--global-theme-color);
+  font-weight: 700;
+
+  a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: underline;
+  }
+
+  // For a line that is one link on its own.
+  &.no-underline a {
+    text-decoration: none;
+  }
+}
