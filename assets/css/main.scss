@@ -145,3 +145,15 @@ $banner-color: #226e93;
     background-color: $banner-color;
   }
 }
+
+// Keep the copyright footer at the bottom of the window on short pages.
+body.sticky-bottom-footer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  > [role="main"] {
+    flex: 1 0 auto;
+    width: 100%;
+  }
+}
