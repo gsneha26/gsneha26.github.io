@@ -25,9 +25,9 @@ I am an Assistant Professor in the [Electrical and Computer Engineering Departme
 [I am looking for multiple Ph.D. students in the 2026–2027 cycle. Apply now →](https://goenkalab.github.io/apply/)
 {: .highlight-blue .no-underline}
 
-I completed my [Ph.D.](https://purl.stanford.edu/px421qh7904) (Specialized hardware-software systems for high-performance evolutionary and clinical genomics) in the Electrical Engineering department at Stanford University where I was advised by Prof. Mark Horowitz and collaborated with Prof. Euan Ashley and Prof. Benedict Paten. Thereafter, I was a Postdoctoral Research Scholar at Stanford Medicine with Prof. Euan Ashley.
+I completed my [Ph.D.](https://purl.stanford.edu/px421qh7904) in the Electrical Engineering department at Stanford University where I was advised by Prof. Mark Horowitz. Thereafter, I was a Postdoctoral Research Scholar at Stanford Medicine with Prof. Euan Ashley.
 
-Previously, I received a Dual Degree (B. Tech. and M. Tech.) in Electrical Engineering from the Indian Institute of Technology, Bombay in 2017 along with the Akshay Dhoke Memorial Award. At IIT Bombay, I worked on my Master's thesis in the High-Performance Computing lab advised by Prof. Sachin Patkar. I contributed to the Pratham project which is the first student satellite project of IIT Bombay launched by the Indian Space Research Organization (ISRO) on September 26, 2016. I have been fortunate to participate in a semester exchange program at the Cooper Union for the Advancement of Science and Art, New York.
+Previously, I received a Dual Degree (B. Tech. and M. Tech.) in Electrical Engineering from the Indian Institute of Technology, Bombay in 2017. I contributed to the Pratham project which is the first student satellite project of IIT Bombay launched by the Indian Space Research Organization (ISRO) on September 26, 2016. I have been fortunate to participate in a semester exchange program at the Cooper Union for the Advancement of Science and Art, New York.
 
 I am a trained classical dancer with a Master's in Dance in Bharat Natyam from the Art Society, Mumbai.
 
