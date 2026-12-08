@@ -72,3 +72,28 @@
     white-space: nowrap;
   }
 }
+
+// Social icons placed directly under the headshot.
+.profile .profile-social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 1.6rem;
+
+  a {
+    color: var(--global-text-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  img,
+  svg {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}
