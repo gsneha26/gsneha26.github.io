@@ -22,9 +22,6 @@ latest_posts:
 
 I am an Assistant Professor in the [Electrical and Computer Engineering Department](https://ece.princeton.edu/people/sneha-d-goenka) at Princeton University, where I lead [GoenkaLab](https://goenkalab.github.io/). I am also associated faculty in the [Computer Science Department](https://www.cs.princeton.edu/), the [Princeton Institute for Computational Science and Engineering (PICSciE)](https://researchcomputing.princeton.edu/about/people/picscie-associated-faculty) and the [Princeton Precision Health Initiative (PPH)](https://pph.princeton.edu/).
 
-I am looking for postdocs, graduate students and undergraduate students to join my lab. Please read the [guidelines on the lab website](https://goenkalab.github.io/apply/) before reaching out.
-{: .highlight-blue}
-
 [I am looking for multiple Ph.D. students in the 2026–2027 cycle. Apply now →](https://goenkalab.github.io/apply/)
 {: .highlight-blue .no-underline}
 
