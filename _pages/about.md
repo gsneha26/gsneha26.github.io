@@ -10,7 +10,7 @@ profile:
   more_info: >
     <p>goenka [at] princeton (dot) edu</p>
 
-selected_papers: true
+selected_papers: false # rendered in the page body so the heading can carry a See all link
 social: true
 
 announcements:
@@ -37,7 +37,10 @@ I am a trained classical dancer with a Master's in Dance in Bharat Natyam from t
 - Hardware and GPU acceleration for comparative genomics and whole genome alignment.
 - Languages and compilers for genomics.
 
-## Selected awards
+<div class="section-heading">
+  <h2>Selected awards</h2>
+  <a href="{{ '/awards/' | relative_url }}">See all →</a>
+</div>
 
 - Biswas Family Foundation Fast Grant, 2026
 - [MIT Technology Review Innovator of the Year](https://www.technologyreview.com/2025/09/08/1121509/innovator-of-the-year-sneha-goenka/), 2025
@@ -45,3 +48,9 @@ I am a trained classical dancer with a Master's in Dance in Bharat Natyam from t
 - [NVIDIA Graduate Fellowship](https://research.nvidia.com/graduate-fellowships/2022), 2022
 - Cadence Women in Technology Scholar, 2021
 
+<div class="section-heading">
+  <h2>Selected publications</h2>
+  <a href="{{ '/publications/' | relative_url }}">See all →</a>
+</div>
+
+{% include selected_papers.liquid %}
