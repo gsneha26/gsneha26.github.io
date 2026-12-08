@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /media/
-title: Media
+permalink: /press/
+title: Press
 nav: true
 nav_order: 5
 ---
