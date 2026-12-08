@@ -33,9 +33,10 @@ I am a trained classical dancer with a Master's in Dance in Bharat Natyam from t
 
 ## Research interests
 
-- Clinical sequencing and rapid genetic diagnosis. I led the computational team for the [world's fastest genome diagnosis technique](https://www.guinnessworldrecords.com/world-records/675050-fastest%C2%A0dna-sequencing%C2%A0technique).
-- Hardware and GPU acceleration for comparative genomics and whole genome alignment.
-- Languages and compilers for genomics.
+- **Clinical genomics and rapid diagnosis.** Taking critically ill patients from a sample to a genetic diagnosis within hours. I led the computational team for the [world's fastest genome diagnosis technique](https://www.guinnessworldrecords.com/world-records/675050-fastest%C2%A0dna-sequencing%C2%A0technique). We are now applying AI techniques to make this pipeline more robust and improve diagnostic rates.
+- **New directions.** Computational methods for spatial transcriptomics and human pangenomics.
+- **Full-stack solutions.** We co-design the entire stack, from programming abstractions and compilers down to hardware kernels, and use AI techniques to make bioinformatics pipelines robust as well as efficient.
+- **Hardware and GPU acceleration.** Accelerators and GPU algorithms for comparative genomics.
 
 <div class="section-heading">
   <h2>Selected awards</h2>
