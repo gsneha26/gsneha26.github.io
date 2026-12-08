@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /news/
-title: News
+permalink: /media/
+title: Media
 nav: true
 nav_order: 5
 ---
